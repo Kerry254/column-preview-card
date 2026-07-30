@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700&family=Lexend+Deca:wght@400&display=swap');
+
+:root {
+  --gold-500: hsl(31, 77%, 52%);
+  --cyan-800: hsl(184, 100%, 22%);
+  --green-950: hsl(179, 100%, 13%);
+  --white-transparent: hsla(0, 0%, 100%, 0.75);
+  --gray-100: hsl(0, 0%, 95%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--gray-100);
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 0.9375rem; /* 15px */
+  padding: 1.5rem;
+}
+
+.pricing {
+  display: flex;
+  flex-direction: column;
+  max-width: 22.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.pricing__card {
+  padding: 2.5rem 2rem;
+  color: var(--white-transparent);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pricing__card--sedans {
+  background-color: var(--gold-500);
+}
+
+.pricing__card--suvs {
+  background-color: var(--cyan-800);
+}
+
+.pricing__card--luxury {
+  background-color: var(--green-950);
+}
+
+.pricing__icon {
+  width: 3.125rem;
+  height: auto;
+}
+
+.pricing__title {
+  font-family: 'Big Shoulders', sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gray-100);
+}
+
+.pricing__desc {
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.pricing__btn {
+  align-self: flex-start;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 100px;
+  background-color: var(--gray-100);
+  text-decoration: none;
+  font-weight: 400;
+  border: 2px solid var(--gray-100);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pricing__btn--sedans {
+  color: var(--gold-500);
+}
+
+.pricing__btn--suvs {
+  color: var(--cyan-800);
+}
+
+.pricing__btn--luxury {
+  color: var(--green-950);
+}
+
+.pricing__btn:hover {
+  background-color: transparent;
+  color: var(--gray-100);
+}
+
+/* Desktop layout */
+@media (min-width: 60rem) {
+  .pricing {
+    flex-direction: row;
+    max-width: 66rem;
+  }
+
+  .pricing__card {
+    flex: 1;
+    padding: 3rem 2.5rem 2.5rem;
+  }
+
+  .pricing__desc {
+    margin-bottom: 2.5rem;
+  }
+
+  .pricing__btn {
+    margin-top: auto;
+  }
+}
